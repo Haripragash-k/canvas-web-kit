@@ -1,8 +1,11 @@
 import { ArrowRight, ShieldCheck, Clock, Truck } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/hero-pharmacy.jpg";
 
 const Hero = () => {
+  const navigate = useNavigate();
+  
   return (
     <section className="relative pt-24 pb-16 md:pt-32 md:pb-24 overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--gradient-primary),_transparent_50%)] opacity-20"></div>
@@ -27,7 +30,11 @@ const Hero = () => {
             </p>
             
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="gap-2 shadow-lg hover:shadow-xl transition-shadow">
+              <Button 
+                size="lg" 
+                className="gap-2 shadow-lg hover:shadow-xl transition-shadow"
+                onClick={() => navigate("/auth")}
+              >
                 Order Now <ArrowRight className="w-4 h-4" />
               </Button>
               <Button size="lg" variant="outline">

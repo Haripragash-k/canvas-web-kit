@@ -1,7 +1,10 @@
-import { ArrowRight, Smartphone } from "lucide-react";
+import { ArrowRight } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
 const CTA = () => {
+  const navigate = useNavigate();
+  
   return (
     <section className="py-16 md:py-24 bg-gradient-to-br from-primary via-accent to-secondary relative overflow-hidden">
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,_rgba(255,255,255,0.1),_transparent_50%)]"></div>
@@ -20,6 +23,7 @@ const CTA = () => {
             <Button 
               size="lg" 
               className="gap-2 bg-white text-primary hover:bg-white/90 shadow-xl hover:shadow-2xl transition-shadow"
+              onClick={() => navigate("/auth")}
             >
               Start Ordering <ArrowRight className="w-5 h-5" />
             </Button>

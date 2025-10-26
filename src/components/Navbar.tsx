@@ -1,8 +1,10 @@
 import { useState } from "react";
 import { Menu, X, Pill } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
 const Navbar = () => {
+  const navigate = useNavigate();
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -34,8 +36,8 @@ const Navbar = () => {
           </div>
 
           <div className="hidden md:flex items-center gap-4">
-            <Button variant="ghost">Login</Button>
-            <Button>Get Started</Button>
+            <Button variant="ghost" onClick={() => navigate("/auth")}>Login</Button>
+            <Button onClick={() => navigate("/auth")}>Get Started</Button>
           </div>
 
           <button
@@ -78,10 +80,10 @@ const Navbar = () => {
               About
             </a>
             <div className="flex flex-col gap-2 pt-4">
-              <Button variant="ghost" className="w-full">
+              <Button variant="ghost" className="w-full" onClick={() => navigate("/auth")}>
                 Login
               </Button>
-              <Button className="w-full">Get Started</Button>
+              <Button className="w-full" onClick={() => navigate("/auth")}>Get Started</Button>
             </div>
           </div>
         )}
