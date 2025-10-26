@@ -16,15 +16,7 @@ const CTA = () => {
             Experience healthcare delivery like never before.
           </p>
           
-          <div className="flex flex-col sm:flex-row gap-4 justify-center pt-4">
-            <Button 
-              size="lg" 
-              variant="secondary"
-              className="gap-2 shadow-xl hover:shadow-2xl transition-shadow"
-            >
-              <Smartphone className="w-5 h-5" />
-              Download App
-            </Button>
+          <div className="flex justify-center pt-4">
             <Button 
               size="lg" 
               className="gap-2 bg-white text-primary hover:bg-white/90 shadow-xl hover:shadow-2xl transition-shadow"
