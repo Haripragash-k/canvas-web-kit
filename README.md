@@ -1,73 +1,36 @@
-# Welcome to your Lovable project
+# Simple Shop (XAMPP-ready)
 
-## Project info
+This is a minimal online shop project using PHP, MySQL, HTML, JavaScript (Bootstrap).  
+It includes: registration with **email verification**, and **password reset** (link + OTP).
 
-**URL**: https://lovable.dev/projects/91bf6efe-ca18-42d0-8724-4fac0933b588
+## What's inside
+- PHP code (uses PDO with prepared statements)
+- Email verification & password reset (uses PHPMailer if installed; falls back to `mail()`)
+- Database schema: `database.sql`
+- Sample products and users
 
-## How can I edit this code?
+## How to install
+1. Put the `shop_project` folder into `C:\xampp\htdocs\` (Windows) or `/opt/lampp/htdocs/`.
+2. Start Apache & MySQL from XAMPP control panel.
+3. Import `database.sql` using phpMyAdmin or CLI:
+   - phpMyAdmin -> Import -> choose `database.sql`
+   - or `mysql -u root < database.sql`
+4. Configure database and email in `includes/config.php`.
+   - For Gmail SMTP, generate an App Password and set `SMTP_USER` and `SMTP_PASS`.
+5. (Recommended) Install PHPMailer via Composer to use SMTP:
+   - `cd shop_project`
+   - `composer require phpmailer/phpmailer`
+   This will create `vendor/` and autoload; the project will then send emails via SMTP.
+6. Visit `http://localhost/shop_project/index.php`.
 
-There are several ways of editing your application.
+## Notes
+- The code references PHPMailer but **PHPMailer is not bundled** in this ZIP to keep size small.
+  Install via Composer or paste the library into `vendor/`.
+- Default sample admin: `admin@example.com` (password in SQL). Replace passwords if needed.
+- For production: enable HTTPS, secure session cookies, and harden config.
 
-**Use Lovable**
+## Password reset options supported
+- Reset by **Link** (token in email)
+- Reset by **OTP** (6-digit code sent in same email)
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/91bf6efe-ca18-42d0-8724-4fac0933b588) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
-
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
-```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/91bf6efe-ca18-42d0-8724-4fac0933b588) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+If you want me to bundle PHPMailer inside the ZIP (or change UI style or include more products), tell me and I'll regenerate the zip.

@@ -1,0 +1,60 @@
+
+
+=== Email Log [2025-10-28 21:23:04] ===
+To: test@example.com
+Subject: Test Subject
+Body:
+Test email body
+=== End Email ===
+
+
+=== Email Log [2025-10-28 21:23:55] ===
+To: halfhari70@gmail.com
+Subject: Verify your email
+Body:
+Hi hari,Please verify your email by clicking this link.
+=== End Email ===
+
+
+=== Email Log [2025-10-28 21:30:11] ===
+To: halfhari70@gmail.com
+Subject: Verify your email
+Body (HTML):
+<p>Hi pragash,</p><p>Please verify your email by clicking <a href='http://localhost/medico2/shop_project/verify.php?token=53cfaf38c24a601457ca64e8ef1e661b72d9b0a4'>this link</a>.</p>
+
+Body (Plain Text):
+Hi pragash,Please verify your email by clicking this link.
+=== End Email ===
+
+
+=== Email Log [2025-10-28 21:32:46] ===
+To: 123@gmail.com
+Subject: Verify your email
+Body (HTML):
+<p>Hi pragash,</p><p>Please verify your email by clicking <a href='http://localhost/medico2/shop_project/verify.php?token=7777aab6725721ce9d4925d8ff8449428718c06d'>this link</a>.</p>
+
+Body (Plain Text):
+Hi pragash,Please verify your email by clicking this link.
+=== End Email ===
+
+
+=== Email Log [2025-10-29 09:33:31] ===
+To: jana@gmail.com
+Subject: Verify your email
+Body (HTML):
+<p>Hi jana,</p><p>Please verify your email by clicking <a href='http://localhost/medico2/shop_project/verify.php?token=140bbc8167b939247c5a01418315ba57ffdbbf2f'>this link</a>.</p>
+
+Body (Plain Text):
+Hi jana,Please verify your email by clicking this link.
+=== End Email ===
+
+
+=== Email Log [2025-10-30 06:20:36] ===
+To: haripragash1302@gami.com
+Subject: Verify your email
+Body (HTML):
+<p>Hi hari,</p><p>Please verify your email by clicking <a href='http://localhost/medico2/shop_project/verify.php?token=c5cd9ddbe73e3bb7d924097a046c3bbfb39bd027'>this link</a>.</p>
+
+Body (Plain Text):
+Hi hari,Please verify your email by clicking this link.
+=== End Email ===
